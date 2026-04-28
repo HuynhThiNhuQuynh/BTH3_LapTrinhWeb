@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\ASUS\\Documents\\prj HK2-N3\\BÀI TẬP LT_WEB\\BaiThucHanhSo3\\CosmeticsAPI\\CosmeticsAPI.csproj": {}
+    "C:\\Users\\ASUS\\Documents\\prj HK2-N3\\BÀI TẬP LT_WEB\\BaiTH3_LapTrinhWeb\\BackEnd\\CosmeticsAPI\\CosmeticsAPI.csproj": {}
   },
   "projects": {
-    "C:\\Users\\ASUS\\Documents\\prj HK2-N3\\BÀI TẬP LT_WEB\\BaiThucHanhSo3\\CosmeticsAPI\\CosmeticsAPI.csproj": {
+    "C:\\Users\\ASUS\\Documents\\prj HK2-N3\\BÀI TẬP LT_WEB\\BaiTH3_LapTrinhWeb\\BackEnd\\CosmeticsAPI\\CosmeticsAPI.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\ASUS\\Documents\\prj HK2-N3\\BÀI TẬP LT_WEB\\BaiThucHanhSo3\\CosmeticsAPI\\CosmeticsAPI.csproj",
+        "projectUniqueName": "C:\\Users\\ASUS\\Documents\\prj HK2-N3\\BÀI TẬP LT_WEB\\BaiTH3_LapTrinhWeb\\BackEnd\\CosmeticsAPI\\CosmeticsAPI.csproj",
         "projectName": "CosmeticsAPI",
-        "projectPath": "C:\\Users\\ASUS\\Documents\\prj HK2-N3\\BÀI TẬP LT_WEB\\BaiThucHanhSo3\\CosmeticsAPI\\CosmeticsAPI.csproj",
+        "projectPath": "C:\\Users\\ASUS\\Documents\\prj HK2-N3\\BÀI TẬP LT_WEB\\BaiTH3_LapTrinhWeb\\BackEnd\\CosmeticsAPI\\CosmeticsAPI.csproj",
         "packagesPath": "C:\\Users\\ASUS\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\ASUS\\Documents\\prj HK2-N3\\BÀI TẬP LT_WEB\\BaiThucHanhSo3\\CosmeticsAPI\\obj\\",
+        "outputPath": "C:\\Users\\ASUS\\Documents\\prj HK2-N3\\BÀI TẬP LT_WEB\\BaiTH3_LapTrinhWeb\\BackEnd\\CosmeticsAPI\\obj\\",
         "projectStyle": "PackageReference",
         "configFilePaths": [
           "C:\\Users\\ASUS\\AppData\\Roaming\\NuGet\\NuGet.Config"

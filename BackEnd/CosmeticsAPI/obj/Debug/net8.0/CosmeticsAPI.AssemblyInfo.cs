@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("CosmeticsAPI")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+a3838d603df2513b36f66576244941f9d67c9eea")]
 [assembly: System.Reflection.AssemblyProductAttribute("CosmeticsAPI")]
 [assembly: System.Reflection.AssemblyTitleAttribute("CosmeticsAPI")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
