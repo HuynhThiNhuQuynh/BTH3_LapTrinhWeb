@@ -1,0 +1,11 @@
+{
+  "Version": 1,
+  "Hash": "RwkmJJGrMqN5ru1sbATsHM+le6GJdRN5zHmTSR5aaeo=",
+  "Source": "CosmeticsAPI",
+  "BasePath": "_content/CosmeticsAPI",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": []
+}
